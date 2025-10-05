@@ -1,0 +1,51 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", Arial, sans-serif;
+}
+
+/* Background */
+body {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(to bottom, #1e1e1e, #111);
+  color: #fff;
+}
+
+/* Center container */
+.center {
+  text-align: center;
+}
+
+/* Banner text */
+#banner span {
+  display: block;
+  font-size: 18px;
+  margin-bottom: 15px;
+  color: #f1f1f1;
+  letter-spacing: 1px;
+}
+
+/* Clock display */
+#Clock {
+  font-size: 50px;
+  font-weight: bold;
+  padding: 20px 40px;
+  border-radius: 12px;
+  background: linear-gradient(135deg, #ffa500, #ff7b00);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.5);
+  color: #fff;
+  min-width: 200px;
+  text-align: center;
+  letter-spacing: 2px;
+  transition: transform 0.3s ease;
+}
+
+/* Hover animation */
+#Clock:hover {
+  transform: scale(1.05);
+}
